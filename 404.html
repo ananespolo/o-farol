@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafeteria O Farol · novo endereço</title>
+  <meta name="robots" content="noindex">
+  <script>
+    // Qualquer página do endereço antigo (/o-farol/cardapio/, por exemplo) vai para a mesma página no novo
+    var resto = location.pathname.replace(/^\/o-farol\/?/, '');
+    location.replace('https://ananespolo.github.io/cafeteria-o-farol/' + resto + location.search + location.hash);
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://ananespolo.github.io/cafeteria-o-farol/">
+</head>
+<body>
+  <p>O site da Cafeteria O Farol mudou de endereço: <a href="https://ananespolo.github.io/cafeteria-o-farol/">ananespolo.github.io/cafeteria-o-farol</a></p>
+</body>
+</html>
